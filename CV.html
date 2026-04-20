@@ -1,443 +1,198 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sofía Mercado Medina - CV</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Sofia Mercado Medina</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+        }
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        .cv-container {
+            width: 800px;
+            background-color: white;
+            display: grid;
+            grid-template-columns: 35% 65%;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
 
-<style>
+        /* Columna Izquierda (Naranja) */
+        .sidebar {
+            background-color: #f2b189;
+            color: #333;
+            padding: 20px;
+        }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid #d9a081;
+            display: block;
+            margin: 0 auto 20px;
+            object-fit: cover;
+        }
 
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f4f4f4;
-}
+        .contact-info {
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
 
-/* CONTENEDOR */
-.container {
-    max-width: 1100px;
-    margin: 40px auto;
-    display: grid;
-    grid-template-columns: 350px 1fr;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-}
+        .contact-info div {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
 
-/* LADO IZQUIERDO */
-.left {
-    background: linear-gradient(180deg, #e3b08c, #d49a73);
-    padding: 30px;
-    color: #2c2c2c;
-}
+        .contact-info i {
+            margin-right: 10px;
+            width: 15px;
+        }
 
-.profile {
-    text-align: center;
-    margin-bottom: 30px;
-}
+        h3 {
+            border-bottom: 2px solid #333;
+            text-transform: uppercase;
+            font-size: 18px;
+            margin-top: 30px;
+        }
 
-.profile img {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    border: 6px solid #b65c4a;
-    object-fit: cover;
-}
+        .sidebar ul {
+            padding-left: 20px;
+            font-size: 14px;
+        }
 
-.profile h1 {
-    margin-top: 15px;
-    font-size: 22px;
-}
+        /* Columna Derecha (Blanca) */
+        .main-content {
+            padding: 40px;
+            background-color: #fff;
+        }
 
-/* SECCIONES */
-.section {
-    margin-top: 25px;
-}
+        .header-name {
+            background-color: #e5c1b3;
+            padding: 20px;
+            margin: -40px -40px 20px -40px;
+        }
 
-.section h2 {
-    font-size: 16px;
-    margin-bottom: 10px;
-    letter-spacing: 1px;
-    border-bottom: 2px solid #000;
-    display: inline-block;
-    padding-bottom: 5px;
-}
+        h1 {
+            color: #5d4037;
+            font-size: 48px;
+            margin: 0;
+            line-height: 1;
+        }
 
-.section p, .section li {
-    font-size: 14px;
-    margin: 6px 0;
-}
+        .section-title {
+            color: #5d4037;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+        }
 
-ul {
-    padding-left: 18px;
-}
+        .section-title::before {
+            content: "▶";
+            margin-right: 10px;
+            font-size: 14px;
+        }
 
-/* DERECHA */
-.right {
-    background: #ffffff;
-    padding: 40px;
-}
+        .job-entry {
+            margin-bottom: 20px;
+        }
 
-.header-name {
-    font-size: 42px;
-    font-weight: 600;
-    color: #5a4634;
-}
+        .job-date {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
 
-.header-sub {
-    margin-top: 10px;
-    color: #888;
-}
+        .job-title {
+            font-weight: bold;
+            color: #333;
+        }
 
-.block {
-    margin-top: 30px;
-}
-
-.block h2 {
-    font-size: 18px;
-    color: #b65c4a;
-    margin-bottom: 10px;
-}
-
-.job {
-    margin-bottom: 20px;
-}
-
-.job strong {
-    font-size: 15px;
-}
-
-.job span {
-    font-size: 13px;
-    color: #777;
-}
-
-/* EFECTO HOVER (detalle pro) */
-.container:hover {
-    transform: scale(1.01);
-    transition: 0.3s;
-}
-
-</style>
+        .job-desc {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #444;
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+    </style>
 </head>
-
 <body>
 
-<div class="container">
+    <div class="cv-container">
+        <aside class="sidebar">
+            <img src="tu-foto.jpg" alt="Sofia Mercado" class="profile-img">
+            
+            <div class="contact-info">
+                <div><i class="fas fa-map-marker-alt"></i> Jiquipilco</div>
+                <div><i class="fas fa-phone"></i> 7121911224</div>
+                <div><i class="fas fa-envelope"></i> 20sofiamercado@gmail.com</div>
+            </div>
 
-    <!-- IZQUIERDA -->
-    <div class="left">
+            <h3>Resumen Profesional</h3>
+            <p style="font-size: 14px;">Tengo experiencia en la gestión de tiendas y venta de ropa. Destaco por mi capacidad de liderazgo, mi proactividad y mis habilidades de atención al cliente.</p>
 
-        <div class="profile">
-            <img src="<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sofía Mercado Medina - CV</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
-<style>
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f4f4f4;
-}
-
-/* CONTENEDOR */
-.container {
-    max-width: 1100px;
-    margin: 40px auto;
-    display: grid;
-    grid-template-columns: 350px 1fr;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-}
-
-/* LADO IZQUIERDO */
-.left {
-    background: linear-gradient(180deg, #e3b08c, #d49a73);
-    padding: 30px;
-    color: #2c2c2c;
-}
-
-.profile {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.profile img {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    border: 6px solid #b65c4a;
-    object-fit: cover;
-}
-
-.profile h1 {
-    margin-top: 15px;
-    font-size: 22px;
-}
-
-/* SECCIONES */
-.section {
-    margin-top: 25px;
-}
-
-.section h2 {
-    font-size: 16px;
-    margin-bottom: 10px;
-    letter-spacing: 1px;
-    border-bottom: 2px solid #000;
-    display: inline-block;
-    padding-bottom: 5px;
-}
-
-.section p, .section li {
-    font-size: 14px;
-    margin: 6px 0;
-}
-
-ul {
-    padding-left: 18px;
-}
-
-/* DERECHA */
-.right {
-    background: #ffffff;
-    padding: 40px;
-}
-
-.header-name {
-    font-size: 42px;
-    font-weight: 600;
-    color: #5a4634;
-}
-
-.header-sub {
-    margin-top: 10px;
-    color: #888;
-}
-
-.block {
-    margin-top: 30px;
-}
-
-.block h2 {
-    font-size: 18px;
-    color: #b65c4a;
-    margin-bottom: 10px;
-}
-
-.job {
-    margin-bottom: 20px;
-}
-
-.job strong {
-    font-size: 15px;
-}
-
-.job span {
-    font-size: 13px;
-    color: #777;
-}
-
-/* EFECTO HOVER (detalle pro) */
-.container:hover {
-    transform: scale(1.01);
-    transition: 0.3s;
-}
-
-</style>
-</head>
-
-<body>
-
-<div class="container">
-
-    <!-- IZQUIERDA -->
-    <div class="left">
-
-        <div class="profile">
-            <img src="foto.jpg" alt="Foto">
-            <h1>Sofía Mercado</h1>
-        </div>
-
-        <div class="section">
-            <h2>CONTACTO</h2>
-            <p>📍 Jiquipilco</p>
-            <p>📞 7121911224</p>
-            <p>✉️ 20sofiamercado@gmail.com</p>
-        </div>
-
-        <div class="section">
-            <h2>PERFIL</h2>
-            <p>
-                Experiencia en gestión de tiendas y ventas.
-                Destaco por liderazgo, proactividad y excelente trato al cliente.
-            </p>
-        </div>
-
-        <div class="section">
-            <h2>APTITUDES</h2>
+            <h3>Aptitudes</h3>
             <ul>
                 <li>Atención al cliente</li>
-                <li>Ventas</li>
-                <li>Liderazgo</li>
-                <li>Organización</li>
-                <li>Comunicación</li>
+                <li>Habilidad para las ventas</li>
+                <li>Excelente atención al cliente</li>
+                <li>Proavevidad</li>
+                <li>Capacidad de liderazgo</li>
+                <li>Espíritu emprendedor</li>
+                <li>Comunicación afectiva</li>
+                <li>Conocimiento del sector</li>
             </ul>
-        </div>
 
-        <div class="section">
-            <h2>EDUCACIÓN</h2>
-            <p>Preparatoria en curso</p>
-        </div>
+            <h3>Formación</h3>
+            <p style="font-size: 14px;"><strong>2026</strong><br>ESTUDIANTE / 6 SEMESTRE DE PREPA EN EL ICC IXTLAHUACA</p>
 
-        <div class="section">
-            <h2>IDIOMAS</h2>
-            <p>Español (Nativo)</p>
-            <p>Inglés (B1)</p>
-        </div>
+            <h3>Idiomas</h3>
+            <p style="font-size: 14px;">ESPAÑOL: NATIVO<br>INGLÉS: B1</p>
+        </aside>
 
-    </div>
+        <main class="main-content">
+            <div class="header-name">
+                <h1>Sofia<br>Mercado<br>Medina</h1>
+            </div>
 
-    <!-- DERECHA -->
-    <div class="right">
-
-        <div class="header-name">
-            Sofía Mercado Medina
-        </div>
-        <div class="header-sub">
-            Atención al cliente • Ventas • Liderazgo
-        </div>
-
-        <div class="block">
-            <h2>EXPERIENCIA LABORAL</h2>
-
-            <div class="job">
-                <strong>Encargada de tienda</strong><br>
-                <span>2025 - Actual</span>
-                <ul>
-                    <li>Atención y resolución de clientes</li>
-                    <li>Control de caja y ventas</li>
-                    <li>Supervisión del personal</li>
-                    <li>Organización del establecimiento</li>
+            <div class="section-title">HISTORIAL LABORAL</div>
+            
+            <div class="job-entry">
+                <div class="job-date">Diciembre 2025 - Actual</div>
+                <div class="job-title">Encargada de tienda Pijamas | Temoaya, Tabasco</div>
+                <ul class="job-desc">
+                    <li>Atención al cliente en la resolución de cualquier duda o reclamación.</li>
+                    <li>Venta y cobro al cliente cuando la carga de trabajo lo haga posible.</li>
+                    <li>Control de contabilidad y facturación, supervisión de cajas y cierre diario.</li>
+                    <li>Supervisión del orden, la limpieza y los estándares de calidad establecidos.</li>
+                    <li>Coordinación del personal para asegurar el cumplimiento de los objetivos de ventas.</li>
                 </ul>
             </div>
 
-            <div class="job">
-                <strong>Vendedora de ropa</strong><br>
-                <span>2025</span>
-                <ul>
-                    <li>Atención al cliente</li>
-                    <li>Asesoramiento de productos</li>
-                    <li>Cierre de ventas</li>
-                    <li>Orden y limpieza</li>
+            <div class="job-entry">
+                <div class="job-date">Diciembre 2025 - Enero 2026</div>
+                <div class="job-title">Vendedora de ropa Pijamas | Temoaya</div>
+                <ul class="job-desc">
+                    <li>Atender a los clientes: Saludar, ayudarles, Mostrar el producto.</li>
+                    <li>Asesorar en estilo: Recomendar tallas y pijamas según el estilo del cliente.</li>
+                    <li>Realizar ventas: Convencer de manera respetuosa y cerrar la compra.</li>
+                    <li>Organización y acomodo de mercancía.</li>
+                    <li>Manejo de la caja.</li>
                 </ul>
             </div>
-
-        </div>
-
+        </main>
     </div>
-
-</div>
-
-</body>
-</html>" alt="Foto">
-            <h1>Sofía Mercado</h1>
-        </div>
-
-        <div class="section">
-            <h2>CONTACTO</h2>
-            <p>📍 Jiquipilco</p>
-            <p>📞 7121911224</p>
-            <p>✉️ 20sofiamercado@gmail.com</p>
-        </div>
-
-        <div class="section">
-            <h2>PERFIL</h2>
-            <p>
-                Experiencia en gestión de tiendas y ventas.
-                Destaco por liderazgo, proactividad y excelente trato al cliente.
-            </p>
-        </div>
-
-        <div class="section">
-            <h2>APTITUDES</h2>
-            <ul>
-                <li>Atención al cliente</li>
-                <li>Ventas</li>
-                <li>Liderazgo</li>
-                <li>Organización</li>
-                <li>Comunicación</li>
-            </ul>
-        </div>
-
-        <div class="section">
-            <h2>EDUCACIÓN</h2>
-            <p>Preparatoria en curso</p>
-        </div>
-
-        <div class="section">
-            <h2>IDIOMAS</h2>
-            <p>Español (Nativo)</p>
-            <p>Inglés (B1)</p>
-        </div>
-
-    </div>
-
-    <!-- DERECHA -->
-    <div class="right">
-
-        <div class="header-name">
-            Sofía Mercado Medina
-        </div>
-        <div class="header-sub">
-            Atención al cliente • Ventas • Liderazgo
-        </div>
-
-        <div class="block">
-            <h2>EXPERIENCIA LABORAL</h2>
-
-            <div class="job">
-                <strong>Encargada de tienda</strong><br>
-                <span>2025 - Actual</span>
-                <ul>
-                    <li>Atención y resolución de clientes</li>
-                    <li>Control de caja y ventas</li>
-                    <li>Supervisión del personal</li>
-                    <li>Organización del establecimiento</li>
-                </ul>
-            </div>
-
-            <div class="job">
-                <strong>Vendedora de ropa</strong><br>
-                <span>2025</span>
-                <ul>
-                    <li>Atención al cliente</li>
-                    <li>Asesoramiento de productos</li>
-                    <li>Cierre de ventas</li>
-                    <li>Orden y limpieza</li>
-                </ul>
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
 
 </body>
 </html>
